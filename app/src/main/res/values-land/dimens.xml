@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="fab_margin">48dp</dimen>
+    <dimen name="margin_regular">48dp</dimen>
+    <dimen name="margin_wide">48dp</dimen>
+    <dimen name="text_heading">48sp</dimen>
+</resources>
